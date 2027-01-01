@@ -10,7 +10,10 @@ def home():
 
 @app.route("/about")
 def about():
-    return render_template("about.html")
+    name = "Harsh kushwaha"
+    city = "Raipur"
+    price = 800
+    return render_template("about.html",name=name,city=city,price=price)
 
 if __name__ == "__main__":
     app.run(debug=True)
